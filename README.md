@@ -38,7 +38,7 @@
 
 | 模型 | 配置 | 权重 | 当前状态 |
 | --- | --- | --- | --- |
-| GroundingDINO Swin-B | `groundingdino/config/GroundingDINO_SwinB_cfg.py` | `groundingdino_swinb_cogcoor.pth` | 已完成横竖两份静态 OM 部署与测速，横图真实输入功能验证通过 |
+| GroundingDINO Swin-B | `groundingdino/config/GroundingDINO_SwinB_cfg.py` | `groundingdino_swinb_cogcoor.pth` | 已完成横竖静态 OM 部署、性能与 E2E 测试、图片 Demo 和 COCO val2017 全集 AP 验证 |
 
 官方权重：<https://github.com/IDEA-Research/GroundingDINO/releases/download/v0.1.0-alpha2/groundingdino_swinb_cogcoor.pth>
 
