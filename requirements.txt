@@ -1,0 +1,16 @@
+# Export / ONNX tools. No CUDA extension installation is required.
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.39.3
+timm==1.0.28
+numpy>=1.24,<2
+onnx==1.15.0
+onnxruntime==1.17.3
+onnxsim==0.4.36
+addict==2.4.0
+yapf==0.40.2
+Pillow>=10
+PyYAML
+# PyACL is supplied by the matching CANN runtime; source CANN set_env.sh first.
+tokenizers>=0.15,<1
+pycocotools>=2.0
